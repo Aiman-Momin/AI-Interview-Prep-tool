@@ -1,4 +1,4 @@
-project is a fully functional web app that helps users practice real interview questions, get instant tailored feedback, and track their progress over time
+Built a project that is a web app that helps users practice real interview questions, get instant tailored feedback, and track their progress over time
 
 
 ### Core Framework
